@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">navHUD</string>
+    <string name="accessibility_service_description">BLE demo companion for the ESP32 navigation HUD.</string>
+</resources>
